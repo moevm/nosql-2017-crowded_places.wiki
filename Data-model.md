@@ -44,26 +44,29 @@ M ~ 2065 * (100 + 8) + 15 = 223035 байт, где 100 - средняя окр�
 <td>column</td><td>type</td>
 </tr>
 <tr>
-<td>town</td><td>string</td>
+<td>Town </td><td>varchar</td>
 </tr>
 <tr>
-<td>place_name</td><td>string</td>
+<td>place_name</td><td>varchar</td>
 </tr>
 <tr>
-<td>coordinates</td><td>string</td>
+<td>Coordinate lat</td><td>decimal</td>
+</tr>
+<tr>
+<td>Coordinate long</td><td>decimal</td>
 </tr>
 <tr>
 <td>counter_of_mentions</td><td>int</td>
 </tr>
 </table>
 <br>
-1.	Таблица 1_1 (326 байт)
-●	Town - varchar(100) , 100 байт
-●	Coordinate lat - decimal, 9 байт (при точности 10-19 символов)
-●	Coordinate long - decimal, 9 байт (при точности 10-19 символов)
-●	Place name - varchar(200) , 200 байт
-●	Counter pf mentions -счетчик, 8 байт
-Для хранения информации о местах Санкт-Петербурга потребуется памяти:
+Таблица 1_1 (326 байт)<br>
+* Town - varchar(100) , 100 байт<br>
+* Coordinate lat - decimal, 9 байт (при точности 10-19 символов)<br>	
+* Coordinate long - decimal, 9 байт (при точности 10-19 символов)<br>
+* Place name - varchar(200) , 200 байт<br>
+* Counter pf mentions -счетчик, 8 байт<br>
+Для хранения информации о местах Санкт-Петербурга потребуется памяти:<br>
 M ~ 2065 * (100 + 200 + 8 + 9 + 9) = 673190 байт
 
 Нереляционная модель имеет преимущество в виде меньшего расхода памяти на диске.
